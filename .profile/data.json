@@ -1,0 +1,785 @@
+{
+ "key": "1c2204d7",
+ "stars": 5,
+ "contributions": 33,
+ "repos": 71,
+ "followers": 9,
+ "languages": [
+  [
+   "TypeScript",
+   698078
+  ],
+  [
+   "HTML",
+   387727
+  ],
+  [
+   "C++",
+   371581
+  ],
+  [
+   "JavaScript",
+   357891
+  ],
+  [
+   "Java",
+   264842
+  ],
+  [
+   "Python",
+   165425
+  ],
+  [
+   "CSS",
+   152917
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 8,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 2
+ },
+ "pins": [
+  {
+   "name": "Namaste-Yatra",
+   "url": "https://github.com/Shashi-Srivastav/Namaste-Yatra",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Namaste-Yatra",
+   "url": "https://github.com/Shashi-Srivastav/Namaste-Yatra",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Rasooi-Ghar-Restaurant",
+   "url": "https://github.com/Shashi-Srivastav/Rasooi-Ghar-Restaurant",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "HRM-Practice-Hub",
+   "url": "https://github.com/Shashi-Srivastav/HRM-Practice-Hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "SDET-FINAL",
+   "url": "https://github.com/Shashi-Srivastav/SDET-FINAL",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "postman",
+   "url": "https://github.com/Shashi-Srivastav/postman",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "National-Princess-Day",
+   "url": "https://github.com/Shashi-Srivastav/National-Princess-Day",
+   "text": "A delightful interactive Next.js website celebrating National Princess Day with love letters, music playlists, animated flip cards, and beautiful animations. Built with TypeScript, Tailwind CSS, and Framer Motion.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "christmas-threejs",
+   "url": "https://github.com/Shashi-Srivastav/christmas-threejs",
+   "text": "A christmas scene created with three.js, react three fiber, gaussian splatting and blockade labs with lots of shaders.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "HBD-CARD",
+   "url": "https://github.com/Shashi-Srivastav/HBD-CARD",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Happy-Birthday",
+   "url": "https://github.com/Shashi-Srivastav/Happy-Birthday",
+   "text": "🎂 A customizable birthday website template — wish your loved ones in a creative and beautiful way!",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PlaywrightPython",
+   "url": "https://github.com/Shashi-Srivastav/PlaywrightPython",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PLAYWRITE-WITH-JAVA-PROJECT",
+   "url": "https://github.com/Shashi-Srivastav/PLAYWRITE-WITH-JAVA-PROJECT",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "SELENIUM-WITH-JAVA-ORANGEHRM-PROJECT",
+   "url": "https://github.com/Shashi-Srivastav/SELENIUM-WITH-JAVA-ORANGEHRM-PROJECT",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Manual-Testing-Project",
+   "url": "https://github.com/Shashi-Srivastav/Manual-Testing-Project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "SeleniumAutomationFramework2025",
+   "url": "https://github.com/Shashi-Srivastav/SeleniumAutomationFramework2025",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "FMHY",
+   "url": "https://github.com/Shashi-Srivastav/FMHY",
+   "text": "https://fmhy.net/",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ineuron-dsa-faang-python-javascript",
+   "url": "https://github.com/Shashi-Srivastav/ineuron-dsa-faang-python-javascript",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "company-wise-dsa",
+   "url": "https://github.com/Shashi-Srivastav/company-wise-dsa",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "company-wise-projects",
+   "url": "https://github.com/Shashi-Srivastav/company-wise-projects",
+   "text": "Top ideas for a particular compmay to build some crazy projects.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "100-Days-Of-Hell-With-Python-Algotrading",
+   "url": "https://github.com/Shashi-Srivastav/100-Days-Of-Hell-With-Python-Algotrading",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "readme-ai-streamlit",
+   "url": "https://github.com/Shashi-Srivastav/readme-ai-streamlit",
+   "text": "Automated README file generator 🧚‍♀️",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "assignments",
+   "url": "https://github.com/Shashi-Srivastav/assignments",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "daily-code",
+   "url": "https://github.com/Shashi-Srivastav/daily-code",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "github-readme-stats",
+   "url": "https://github.com/Shashi-Srivastav/github-readme-stats",
+   "text": ":zap: Dynamically generated stats for your github readmes",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "awesome-learning-resources",
+   "url": "https://github.com/Shashi-Srivastav/awesome-learning-resources",
+   "text": "🔥 Awesome list of resources on Web Development.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "namaste-javascript-notes",
+   "url": "https://github.com/Shashi-Srivastav/namaste-javascript-notes",
+   "text": "It maintains my version of namaste js notes which I learnt from Namaste JS YouTube Playlist by Akshay Saini (@akshaymarch7).",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Namaste-React-Main",
+   "url": "https://github.com/Shashi-Srivastav/Namaste-React-Main",
+   "text": "Namaste React live course By Akshay Saini. This is a repository containing the react assignment of the Namaste-React course",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "reactjs-interview-questions",
+   "url": "https://github.com/Shashi-Srivastav/reactjs-interview-questions",
+   "text": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "javascript-interview-questions",
+   "url": "https://github.com/Shashi-Srivastav/javascript-interview-questions",
+   "text": "List of 1000 JavaScript Interview Questions",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "juice-shop",
+   "url": "https://github.com/Shashi-Srivastav/juice-shop",
+   "text": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "chai-aur-react",
+   "url": "https://github.com/Shashi-Srivastav/chai-aur-react",
+   "text": "chai aur react series on youtube",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "TikTok-Clone",
+   "url": "https://github.com/Shashi-Srivastav/TikTok-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Swiggy-Zomato-Low-Level-Design",
+   "url": "https://github.com/Shashi-Srivastav/Swiggy-Zomato-Low-Level-Design",
+   "text": "This is demo code for LLD Bootcamp. It is not intended to be production level code and can be improved, but it sets the thought process and provides examples for how classes can be structured in a food delivery app like Swiggy or Zomato. process",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Social-App",
+   "url": "https://github.com/Shashi-Srivastav/Social-App",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "openaudible",
+   "url": "https://github.com/Shashi-Srivastav/openaudible",
+   "text": "Audiobook Manager for Audible Users",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Social-Media",
+   "url": "https://github.com/Shashi-Srivastav/Social-Media",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Spotify-Clone",
+   "url": "https://github.com/Shashi-Srivastav/Spotify-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Messenger",
+   "url": "https://github.com/Shashi-Srivastav/Messenger",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Taskify",
+   "url": "https://github.com/Shashi-Srivastav/Taskify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Portfolio2.0",
+   "url": "https://github.com/Shashi-Srivastav/Portfolio2.0",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MernApp",
+   "url": "https://github.com/Shashi-Srivastav/MernApp",
+   "text": "my first mern app",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Razorpay",
+   "url": "https://github.com/Shashi-Srivastav/Razorpay",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "JS-Mini-Project-Connect-With-Me",
+   "url": "https://github.com/Shashi-Srivastav/JS-Mini-Project-Connect-With-Me",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "JS-Mini-Project-Counter",
+   "url": "https://github.com/Shashi-Srivastav/JS-Mini-Project-Counter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "LLD-Design-Patterns",
+   "url": "https://github.com/Shashi-Srivastav/LLD-Design-Patterns",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "WSAGAScript",
+   "url": "https://github.com/Shashi-Srivastav/WSAGAScript",
+   "text": "Scripts to install Google Apps into a WSA image. Plus optional root",
+   "fork": true,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Amazon-Clone",
+   "url": "https://github.com/Shashi-Srivastav/Amazon-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "STRIVER_SDE_SHEET_191",
+   "url": "https://github.com/Shashi-Srivastav/STRIVER_SDE_SHEET_191",
+   "text": "191 DSA LEETCODE PROBLEM GIVEN BY STRIVER SOLVED IN A EFFECTIVE WAY",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "next13-spotify",
+   "url": "https://github.com/Shashi-Srivastav/next13-spotify",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "notion-clone-tutorial",
+   "url": "https://github.com/Shashi-Srivastav/notion-clone-tutorial",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "FAANG-Coding-Interview-Questions",
+   "url": "https://github.com/Shashi-Srivastav/FAANG-Coding-Interview-Questions",
+   "text": "A curated List of Coding Questions Asked in FAANG Interviews",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "leetcode-company-wise-problems-2022",
+   "url": "https://github.com/Shashi-Srivastav/leetcode-company-wise-problems-2022",
+   "text": "Lists of company wise questions available on leetcode premium. Every csv file in the companies directory corresponds to a list of questions on leetcode for a specific company based on the leetcode company tags. Updated as of May, 2022.",
+   "fork": true,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Github-Clone",
+   "url": "https://github.com/Shashi-Srivastav/Github-Clone",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "skill-icons",
+   "url": "https://github.com/Shashi-Srivastav/skill-icons",
+   "text": "Showcase your skills on your Github readme or resumé with ease ✨",
+   "fork": true,
+   "stars": 0,
+   "language": "SVG",
+   "topics": []
+  },
+  {
+   "name": "Cool-GIFs-For-GitHub",
+   "url": "https://github.com/Shashi-Srivastav/Cool-GIFs-For-GitHub",
+   "text": "🤝 Awesome List of GIFs & avatars to use in GitHub.",
+   "fork": true,
+   "stars": 0,
+   "language": "Markdown",
+   "topics": []
+  },
+  {
+   "name": "Project-SkyLink-Weather-Forecasting-App",
+   "url": "https://github.com/Shashi-Srivastav/Project-SkyLink-Weather-Forecasting-App",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Project-Simon-Says-Game",
+   "url": "https://github.com/Shashi-Srivastav/Project-Simon-Says-Game",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DSA-Supreme",
+   "url": "https://github.com/Shashi-Srivastav/DSA-Supreme",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Project-Melodify-a-Spotify-Clone-App",
+   "url": "https://github.com/Shashi-Srivastav/Project-Melodify-a-Spotify-Clone-App",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Mini-Project-Pixel-Perfection",
+   "url": "https://github.com/Shashi-Srivastav/Mini-Project-Pixel-Perfection",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "JAVA-DSA",
+   "url": "https://github.com/Shashi-Srivastav/JAVA-DSA",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Python",
+   "url": "https://github.com/Shashi-Srivastav/Python",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Project-Gomoto-Food-Ordering-and-Delivering-Website",
+   "url": "https://github.com/Shashi-Srivastav/Project-Gomoto-Food-Ordering-and-Delivering-Website",
+   "text": "Food Ordering Website",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Web-Development",
+   "url": "https://github.com/Shashi-Srivastav/Web-Development",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "DSA-1",
+   "url": "https://github.com/Shashi-Srivastav/DSA-1",
+   "text": "My DSA Libraray",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Cpp-CWH",
+   "url": "https://github.com/Shashi-Srivastav/Cpp-CWH",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "SQL",
+   "url": "https://github.com/Shashi-Srivastav/SQL",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Power-BI",
+   "url": "https://github.com/Shashi-Srivastav/Power-BI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Google-Data-Studio",
+   "url": "https://github.com/Shashi-Srivastav/Google-Data-Studio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Excel",
+   "url": "https://github.com/Shashi-Srivastav/Excel",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "C-plus-plus",
+   "url": "https://github.com/Shashi-Srivastav/C-plus-plus",
+   "text": "My C++ Lecture Codes",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Shashi-Srivastav",
+   "url": "https://github.com/Shashi-Srivastav/Shashi-Srivastav",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  }
+ ]
+}
